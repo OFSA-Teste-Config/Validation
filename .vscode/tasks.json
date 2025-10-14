@@ -1,0 +1,16 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Sincronizar Repositório na Abertura",
+            "type": "shell",
+            "command": "git fetch --prune",
+            "runOptions": { "runOn": "folderOpen" },
+            "presentation": {
+                "reveal": "never",
+                "panel": "new",
+                "echo": false
+            }
+        }
+    ]
+}

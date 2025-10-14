@@ -1,20 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
-        <members>Solicitacao_Governanca__c</members>
+        <members>ProjectController</members>
+        <members>ProjectControllerTest</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>Project__c</members>
         <name>CustomObject</name>
     </types>
     <types>
-        <members>Solicitacao_Governanca__c</members>
+        <members>Project__c</members>
         <name>CustomTab</name>
     </types>
     <types>
-        <members>Solicitacao_Governanca__c-Layout Solicitacao Governança</members>
+        <members>Project__c-Project Layout</members>
         <name>Layout</name>
     </types>
     <types>
-        <members>Acesso_Solicitacao_Governanca</members>
+        <members>projectList</members>
+        <name>LightningComponentBundle</name>
+    </types>
+    <types>
+        <members>Project_Manager_Permissions</members>
         <name>PermissionSet</name>
     </types>
-    <version>64.0</version>
+    <version>60.0</version>
 </Package>
