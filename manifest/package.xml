@@ -1,29 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Package xmlns="http://soap.sforce.com/2006/04/metadata">
-    <types>
-        <members>ProjectController</members>
-        <members>ProjectControllerTest</members>
-        <name>ApexClass</name>
-    </types>
-    <types>
-        <members>Project__c</members>
-        <name>CustomObject</name>
-    </types>
-    <types>
-        <members>Project__c</members>
-        <name>CustomTab</name>
-    </types>
-    <types>
-        <members>Project__c-Project Layout</members>
-        <name>Layout</name>
-    </types>
-    <types>
-        <members>projectList</members>
-        <name>LightningComponentBundle</name>
-    </types>
-    <types>
-        <members>Project_Manager_Permissions</members>
-        <name>PermissionSet</name>
-    </types>
-    <version>60.0</version>
-</Package>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Project Manager Permissions</label>
+    <hasActivationRequired>false</hasActivationRequired>
+    <apexClassAccesses>
+        <enabled>true</enabled>
+        <apexClass>ProjectController</apexClass>
+    </apexClassAccesses>
+    <fieldPermissions>
+        <editable>true</editable>
+        <readable>true</readable>
+        <field>Project__c.Start_Date__c</field>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <readable>true</readable>
+        <field>Project__c.End_Date__c</field>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <readable>true</readable>
+        <field>Project__c.Status__c</field>
+    </fieldPermissions>
+    <objectPermissions>
+        <allowCreate>true</allowCreate>
+        <allowDelete>true</allowDelete>
+        <allowEdit>true</allowEdit>
+        <allowRead>true</allowRead>
+        <modifyAllRecords>false</modifyAllRecords>
+        <viewAllRecords>false</viewAllRecords>
+        <object>Project__c</object>
+    </objectPermissions>
+</PermissionSet>
