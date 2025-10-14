@@ -1,3 +1,6 @@
+# Validation
+Repositório criado para testar as configurações aplicadas no repositório oficial privado.
+
 # Repositório Oficial - Salesforce OFSA
 
 Este repositório é a fonte central da verdade para o código-fonte e metadados da organização Salesforce da Ourofino Saúde Animal.
@@ -64,28 +67,16 @@ Para garantir a governança, todo o trabalho deve seguir os padrões abaixo.
 
 - **Nomenclatura de Branch:** Use os prefixos `feat/`, `fix/`, `chore/` ou `docs/` para trabalho ativo, e `archived/` para branches inativas. O nome deve conter os números dos tickets (ex: `feat/123456_98765`).
 
-- **Mensagens de Commit:** Todas as mensagens de commit devem seguir o padrão **Conventional Commits**. A estrutura é simples: `<tipo>: <descrição>`. O `<tipo>` descreve a intenção da sua alteração, ajudando a manter o histórico claro e auditável.
+- **Mensagens de Commit:** Todas as mensagens de commit devem seguir o padrão **Conventional Commits**. A estrutura é simples: `<tipo>: <descrição>`. O `<tipo>` descreve a intenção da sua alteração.
 
     - **`feat`**: Para uma **nova funcionalidade**.
-      - *Exemplo:* `feat: Adiciona objeto de Solicitação de Governança`
-
     - **`fix`**: Para a **correção de um bug**.
-      - *Exemplo:* `fix: Corrige regra de validação do status para permitir nulos`
-
     - **`docs`**: Para **alterações na documentação**.
-      - *Exemplo:* `docs: Atualiza o README com o guia de setup`
-
-    - **`style`**: Para **alterações de formatação** que não mudam a lógica do código.
-      - *Exemplo:* `style: Formata classes Apex segundo as regras do Prettier`
-
-    - **`refactor`**: Para **refatoração de código** sem adicionar funcionalidades ou corrigir bugs.
-      - *Exemplo:* `refactor: Otimiza a query de busca de Contatos`
-
-    - **`test`**: Para **adição ou correção de testes** automatizados.
-      - *Exemplo:* `test: Cria classe de teste para o objeto Solicitacao de Governanca`
-
+    - **`style`**: Para **alterações de formatação**.
+    - **`refactor`**: Para **refatoração de código**.
+    - **`test`**: Para **adição ou correção de testes**.
     - **`chore`**: Para **tarefas de manutenção** do repositório.
-      - *Exemplo:* `chore: Atualiza dependências de desenvolvimento via npm`
 
 - **Uso de Labels nos Pull Requests:** Utilize as labels `Status: ...`, `Tipo: ...` e `Prioridade: ...` para classificar seu PR adequadamente no GitHub.
 
+> 🔗 Para o detalhamento completo dos processos, consulte a **Documentação de Governança** oficial.
