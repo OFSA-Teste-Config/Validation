@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="Project List" icon-name="standard:project">
+        <div class="slds-m-around_medium">
+            <template if:true={projects.data}>
+                <lightning-datatable
+                    key-field="Id"
+                    data={projects.data}
+                    columns={columns}>
+                </lightning-datatable>
+            </template>
+            <template if:true={projects.error}>
+                <p>Error loading projects.</p>
+            </template>
+            <template if:false={projects.data}>
+                <lightning-spinner alternative-text="Loading..." size="medium"></lightning-spinner>
+            </template>
+        </div>
+    </lightning-card>
+</template>
