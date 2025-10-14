@@ -78,5 +78,3 @@ Para garantir a governança, todo o trabalho deve seguir os padrões abaixo.
     - **`chore`**: Para **tarefas de manutenção** do repositório.
 
 - **Uso de Labels nos Pull Requests:** Utilize as labels `Status: ...`, `Tipo: ...` e `Prioridade: ...` para classificar seu PR adequadamente no GitHub.
-
-> 🔗 Para o detalhamento completo dos processos, consulte a **Documentação de Governança** oficial.
